@@ -3,17 +3,18 @@
 
 :applications
 
-{:browser ["company.thebrowser.Browser" "com.brave.Browser"],
+{:browser ["com.brave.Browser"],
  :finder ["com.apple.finder"],
  :mail ["com.apple.mail"],
  :skim ["net.sourceforge.skim-app.skim"],
- :term ["org.alacritty" "com.mitchellh.ghostty"],
+ :term ["org.alacritty"],
  :zoom ["us.zoom.xos"]}
 
 :devices
 
 {:pro [{:vendor_id 1452, :product_id 832}],
  :air [{:vendor_id 1452, :product_id 641}],
+ :togo [{:vendor_id 1133, :product_id 45964}],
  :master [{:vendor_id 1133, :product_id 45915}]}
 
 :templates
