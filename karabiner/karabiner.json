@@ -2312,8 +2312,8 @@
             }
           },
           "to" : [ {
-            "key_code" : "page_up",
-            "modifiers" : [ "left_option" ]
+            "key_code" : "home",
+            "modifiers" : [ "left_shift" ]
           } ],
           "conditions" : [ {
             "name" : "z-mode",
@@ -2333,8 +2333,8 @@
             }
           },
           "to" : [ {
-            "key_code" : "page_down",
-            "modifiers" : [ "left_option" ]
+            "key_code" : "end",
+            "modifiers" : [ "left_shift" ]
           } ],
           "conditions" : [ {
             "name" : "z-mode",
