@@ -50,9 +50,9 @@
     ^{:doc/actions [{:program c/fin,   :action "go forward"}]}                                     [r/ksp_ar      [t/kc_cb]      c/finder]
 
     ^{:doc/actions [{:program c/hc,    :action "undo",               :exec hx/undo}
-                    {:program c/mc,    :action "undo",               :exec mc/undo}]}              [r/ksp_al      [r/ko_pu]      c/term]
+                    {:program c/mc,    :action "undo",               :exec mc/undo}]}              [r/ksp_al      [r/ks_hm]      c/term]
     ^{:doc/actions [{:program c/hc,    :action "redo",               :exec hx/redo}
-                    {:program c/mc,    :action "redo",               :exec mc/redo}]}              [r/ksp_ar      [r/ko_pd]      c/term]
+                    {:program c/mc,    :action "redo",               :exec mc/redo}]}              [r/ksp_ar      [r/ks_ed]      c/term]
     ^{:doc/actions [{:program c/hc,    :action "prev-diff",          :exec hx/prev-diff}
                     {:program c/mc,    :action "prev diff",          :exec mc/prev-diff}]}         [r/ksp_au      [r/ko_hm]      c/term]
     ^{:doc/actions [{:program c/hc,    :action "next-diff",          :exec hx/next-diff}
