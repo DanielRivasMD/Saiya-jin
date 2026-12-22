@@ -407,11 +407,11 @@
   ^{:doc/actions
     [{:program "helix-common", :action "undo", :exec ["undo"]}
      {:program "micro", :action "undo", :exec ["Undo"]}]}
-  [:!S#Pleft_arrow [:!Opage_up] :term]
+  [:!S#Pleft_arrow [:!Shome] :term]
   ^{:doc/actions
     [{:program "helix-common", :action "redo", :exec ["redo"]}
      {:program "micro", :action "redo", :exec ["Redo"]}]}
-  [:!S#Pright_arrow [:!Opage_down] :term]
+  [:!S#Pright_arrow [:!Send] :term]
   ^{:doc/actions
     [{:program "helix-common",
       :action "prev-diff",
