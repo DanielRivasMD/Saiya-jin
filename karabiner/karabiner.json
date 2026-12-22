@@ -112,7 +112,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -132,7 +132,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -152,7 +152,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -172,7 +172,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -258,7 +258,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -326,7 +326,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -346,7 +346,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -366,7 +366,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -386,7 +386,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -406,7 +406,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -426,7 +426,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -446,7 +446,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -466,7 +466,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -486,7 +486,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -506,7 +506,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -526,7 +526,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -546,7 +546,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1193,7 +1193,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1213,7 +1213,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1233,7 +1233,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1253,7 +1253,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1273,7 +1273,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1293,7 +1293,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1409,7 +1409,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1429,7 +1429,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1449,7 +1449,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1469,7 +1469,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1489,7 +1489,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -1509,7 +1509,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2156,7 +2156,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2176,7 +2176,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2196,7 +2196,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2216,7 +2216,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2237,7 +2237,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2258,7 +2258,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2321,7 +2321,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2342,7 +2342,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2363,7 +2363,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2384,7 +2384,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2404,7 +2404,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2424,7 +2424,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2478,7 +2478,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2498,7 +2498,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2518,7 +2518,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2699,7 +2699,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2719,7 +2719,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2739,7 +2739,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2759,7 +2759,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2780,7 +2780,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2801,7 +2801,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2822,7 +2822,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -2842,7 +2842,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2862,7 +2862,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2882,7 +2882,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2919,7 +2919,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -2939,7 +2939,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4381,7 +4381,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4401,7 +4401,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4421,7 +4421,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4441,7 +4441,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4461,7 +4461,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4481,7 +4481,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4501,7 +4501,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4521,7 +4521,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4541,7 +4541,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4561,7 +4561,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4581,7 +4581,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4601,7 +4601,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4621,7 +4621,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4641,7 +4641,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4661,7 +4661,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -4681,7 +4681,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4701,7 +4701,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4721,7 +4721,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4741,7 +4741,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4761,7 +4761,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -4781,7 +4781,7 @@
             "type" : "variable_if"
           }, {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6142,7 +6142,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6158,7 +6158,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6173,7 +6173,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6188,7 +6188,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6204,7 +6204,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6220,7 +6220,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6236,7 +6236,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6252,7 +6252,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6477,7 +6477,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -6494,7 +6494,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6511,7 +6511,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -6541,7 +6541,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -6558,7 +6558,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6601,7 +6601,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -6635,7 +6635,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -6717,7 +6717,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -8600,7 +8600,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -8617,7 +8617,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -8634,7 +8634,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -8651,7 +8651,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -9010,7 +9010,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10122,7 +10122,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10139,7 +10139,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10155,7 +10155,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10171,7 +10171,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10188,7 +10188,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10205,7 +10205,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10222,7 +10222,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -10239,7 +10239,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11096,7 +11096,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11113,7 +11113,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11130,7 +11130,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11147,7 +11147,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11164,7 +11164,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11181,7 +11181,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11198,7 +11198,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11215,7 +11215,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11232,7 +11232,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11249,7 +11249,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11266,7 +11266,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11283,7 +11283,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11300,7 +11300,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11317,7 +11317,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11334,7 +11334,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11351,7 +11351,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11368,7 +11368,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11385,7 +11385,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11402,7 +11402,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11419,7 +11419,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11436,7 +11436,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11453,7 +11453,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11470,7 +11470,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11487,7 +11487,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11504,7 +11504,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11521,7 +11521,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11538,7 +11538,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11555,7 +11555,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11572,7 +11572,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11589,7 +11589,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11606,7 +11606,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11623,7 +11623,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11640,7 +11640,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11657,7 +11657,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11674,7 +11674,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11691,7 +11691,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11708,7 +11708,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11725,7 +11725,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11742,7 +11742,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11759,7 +11759,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11776,7 +11776,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11793,7 +11793,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11810,7 +11810,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11827,7 +11827,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11844,7 +11844,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11861,7 +11861,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11878,7 +11878,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11895,7 +11895,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11912,7 +11912,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11929,7 +11929,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11946,7 +11946,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11963,7 +11963,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11980,7 +11980,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -11997,7 +11997,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -12329,7 +12329,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -12346,7 +12346,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -12363,7 +12363,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -13149,7 +13149,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -13166,7 +13166,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -13863,7 +13863,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "company.thebrowser.Browser", "com.brave.Browser" ]
+            "bundle_identifiers" : [ "com.brave.Browser" ]
           } ],
           "type" : "basic"
         }, {
@@ -13880,7 +13880,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
@@ -16272,7 +16272,7 @@
           } ],
           "conditions" : [ {
             "type" : "frontmost_application_if",
-            "bundle_identifiers" : [ "org.alacritty", "com.mitchellh.ghostty" ]
+            "bundle_identifiers" : [ "org.alacritty" ]
           } ],
           "type" : "basic"
         }, {
