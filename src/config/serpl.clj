@@ -8,7 +8,7 @@
 
 (def loop-forward            ["LoopOverTabs"])
 (def loop-backward           ["BackLoopOverTabs"])
-(def replace-serpl                 ["ProcessReplace"])
+(def replace-serpl           ["ProcessReplace"])
 (def help                    ["ShowHelp"])
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
