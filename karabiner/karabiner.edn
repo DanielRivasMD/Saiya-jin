@@ -52,9 +52,9 @@
       :exec ["MoveFocus \"Down\";"]}]}
   [:#Pdown_arrow [:!Tf5] :term]
   ^{:doc/actions [{}]}
-  [:#Popen_bracket [:!OSf7]]
+  [:#Popen_bracket [:open_bracket]]
   ^{:doc/actions [{}]}
-  [:#Pclose_bracket [:!OSf8]]
+  [:#Pclose_bracket [:close_bracket]]
   ^{:doc/actions [{}]}
   [:#Psemicolon [:semicolon]]
   ^{:doc/actions [{}]}
@@ -438,12 +438,12 @@
     [{:program "helix-common",
       :action "buffer picker",
       :exec ["buffer_picker"]}]}
-  [:#Psemicolon [:!Of13]]
+  [:#Psemicolon [:!OShome] :term]
   ^{:doc/actions
     [{:program "helix-common",
       :action "change picker",
       :exec ["changed_file_picker"]}]}
-  [:#Pquote [:!Of14]]
+  [:#Pquote [:!OSend] :term]
   ^{:doc/actions
     [{:program "term", :action "fzf file widget"}
      {:program "helix-popup", :action "open vertically"}
@@ -452,19 +452,9 @@
   [:#Pbackslash [:!Tv] :term]
   ^{:doc/actions
     [{:program "helix-common",
-      :action "move forward",
-      :exec ["normal_mode" "till_prev_char" "MODE"]}]}
-  [:#Pcomma [:!Tpage_up] :term]
-  ^{:doc/actions
-    [{:program "helix-common",
-      :action "move backward",
-      :exec ["normal_mode" "find_till_char" "MODE"]}]}
-  [:#Pperiod [:!Tpage_down] :term]
-  ^{:doc/actions
-    [{:program "helix-common",
       :action "repeat last move",
       :exec ["repeat_last_motion"]}]}
-  [:#Pslash [:!Of16]]
+  [:#Pslash [:!TShome] :term]
   ^{:doc/actions [{}]}
   [:!S#Popen_bracket [:!Sopen_bracket]]
   ^{:doc/actions [{}]}
@@ -529,7 +519,7 @@
     [{:program "helix-common",
       :action "file picker",
       :exec ["file_explorer"]}]}
-  [:#Pright_option [:!Of15]]
+  [:#Pright_option [:!TSend] :term]
   ^{:doc/actions
     [{:program "term", :action "fzf cd widget"}
      {:program "helix-common", :action "unsplit", :exec ["wonly"]}
@@ -577,11 +567,13 @@
   [:#P9 [:9]]
   ^{:doc/actions [{}]}
   [:#P0 [:0]]
+  ^{:doc/actions [{}]}
+  [:#Phyphen [:hyphen]]
   ^{:doc/actions
     [{:program "helix-common",
       :action "split close",
       :exec ["wclose"]}]}
-  [:#Pequal_sign [:!Of18]]
+  [:#Pequal_sign [:!OSf9] :term]
   ^{:doc/actions [{}]}
   [:!S#P1 [:!S1]]
   ^{:doc/actions [{}]}
@@ -2198,7 +2190,7 @@
     [{:program "helix-common",
       :action "last modification",
       :exec ["goto_last_modification"]}]}
-  [:!S#Pspacebar [:!Of17] :term]
+  [:!S#Pspacebar [:!Sf6] :term]
   ^{:doc/actions [{:program "Brave", :action "brave toggle sidebar"}]}
   [:!S#Pspacebar [:!Of11] :browser]
   ^{:doc/actions [{:program "Finder", :action "toggle sidebar"}]}
@@ -2420,7 +2412,7 @@
   [:!Q#Pz [:!Qz]]
   ^{:doc/actions [{}]}
   [:!Q#Pright_control [:!Qright_control]]]}
-{:des "RControl Mode",
+{:des "Control Mode",
  :rules
  [^{:doc/actions [{}]}
   [:!W#Pleft_arrow [:!Wleft_arrow]]
@@ -2678,7 +2670,7 @@
     [{:program "helix-common",
       :action "last modification",
       :exec ["goto_last_modification"]}]}
-  [:!R#Pspacebar [:!Of17] :term]
+  [:!R#Pspacebar [:!Sf6] :term]
   ^{:doc/actions
     [{:program "helix-common",
       :action "delete line start",
