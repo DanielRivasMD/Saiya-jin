@@ -61,15 +61,15 @@
     ; technical glyphs
     ^{:doc/actions [{:program c/hc,    :action "decrement number",   :exec hx/decrement}]}         [t/kp_ob       [r/kt_hm]      c/term]
     ^{:doc/actions [{:program c/hc,    :action "increment number",   :exec hx/increment}]}         [t/kp_cb       [r/kt_ed]      c/term]
-    ^{:doc/actions [{:program c/hc,    :action "buffer picker",      :exec hx/buffer-picker}]}     [t/kp_sc       [f/ko_f13]]
-    ^{:doc/actions [{:program c/hc,    :action "change picker",      :exec hx/change-picker}]}     [t/kp_qu       [f/ko_f14]]
+    ^{:doc/actions [{:program c/hc,    :action "buffer picker",      :exec hx/buffer-picker}]}     [t/kp_sc       [r/kos_hm]     c/term]
+    ^{:doc/actions [{:program c/hc,    :action "change picker",      :exec hx/change-picker}]}     [t/kp_qu       [r/kos_ed]     c/term]
     ^{:doc/actions [{:program c/tm,    :action "fzf file widget"}
                     {:program c/hp,    :action "open vertically"}
                     {:program c/hc,    :action "split right",        :exec hx/vsplit}
                     {:program c/mc,    :action "split right",        :exec mc/vsplit}]}            [t/kp_bl       [b/kt_v]       c/term]
-    ^{:doc/actions [{:program c/hc,    :action "move forward",       :exec hx/prev-move}]}         [t/kp_cm       [r/kt_pu]      c/term]
-    ^{:doc/actions [{:program c/hc,    :action "move backward",      :exec hx/next-move}]}         [t/kp_pe       [r/kt_pd]      c/term]
-    ^{:doc/actions [{:program c/hc,    :action "repeat last move",   :exec hx/last-move}]}         [t/kp_sl       [f/ko_f16]]
+    ; ^{:doc/actions [{:program c/hc,    :action "move forward",       :exec hx/prev-move}]}         [t/kp_cm       [f/kos_f7]     c/term]
+    ; ^{:doc/actions [{:program c/hc,    :action "move backward",      :exec hx/next-move}]}         [t/kp_pe       [f/kos_f8]     c/term]
+    ; ^{:doc/actions [{:program c/hc,    :action "repeat last move",   :exec hx/last-move}]}         [t/kp_sl       [r/kts_hm]     c/term]
 
 
     ^{:doc/actions [{}]}                                                                           [t/ksp_ob      [t/ks_ob]]
@@ -110,7 +110,7 @@
                     {:program c/hc,    :action "split down",         :exec hx/hsplit}
                     {:program c/lg,    :action "decrease content",   :exec lg/dec-content}
                     {:program c/mc,    :action "split down",         :exec mc/hsplit}]}            [a/kp_rs       [b/kt_s]       c/term]
-    ^{:doc/actions [{:program c/hc,    :action "file picker",        :exec hx/file-explorer}]}     [a/kp_ro       [f/ko_f15]]
+    ^{:doc/actions [{:program c/hc,    :action "file picker",        :exec hx/file-explorer}]}     [a/kp_ro       [r/kts_ed]     c/term]
     ^{:doc/actions [{:program c/tm,    :action "fzf cd widget"}
                     {:program c/hc,    :action "unsplit",            :exec hx/wonly}
                     {:program c/lg,    :action "zoom",               :exec lg/zoom}
@@ -139,8 +139,8 @@
     ^{:doc/actions [{}]}                                                                           [n/kp_8        [n/k_8]]
     ^{:doc/actions [{}]}                                                                           [n/kp_9        [n/k_9]]
     ^{:doc/actions [{}]}                                                                           [n/kp_0        [n/k_0]]
-    ; ^{:doc/actions [[n/kp_hy       [f/ko_f14]]
-    ^{:doc/actions [{:program c/hc,    :action "split close",        :exec hx/wclose}]}            [n/kp_eq       [f/ko_f18]]
+    ^{:doc/actions [{}]}                                                                           [n/kp_hy       [n/k_hy]]
+    ^{:doc/actions [{:program c/hc,    :action "split close",        :exec hx/wclose}]}            [n/kp_eq       [f/kos_f9]     c/term]
 
     ^{:doc/actions [{}]}                                                                           [n/ksp_1       [n/ks_1]]
     ^{:doc/actions [{}]}                                                                           [n/ksp_2       [n/ks_2]]
